@@ -1,25 +1,57 @@
-## 👋 Hey, I'm Mishal Abdullah.
-A badass programmer with a **passion** for Hacking things. Constantly building highly niche tools and working on projects that other developers fear to work. 
+<h1 align="center">Mishal Abdullah</h1>
 
-## [My Website](https://mishalabdullah.com)
-[![My Website](/image.png)](https://mishalabdullah.com)
+<p align="center"><strong>I build the weird little tool I wish already existed.</strong></p>
 
-# 💻 Tech Tools
+<p align="center">
+  Sometimes it’s an AI code reviewer. Sometimes it’s a Chrome extension that tells me to take a breath.
+</p>
 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)   ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white)  ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![WAGMI](https://img.shields.io/badge/WAGMI-%23FF69B4.svg?style=for-the-badge)![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-%2308B2E3.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-%237267E2.svg?style=for-the-badge&logo=solidity&logoColor=white)
+<p align="center">
+  <a href="https://mishalabdullah.com"><strong>Explore my work ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://mishalabdullah.com/blogs/">Read the blog</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@Mishal-Abdullah">Watch on YouTube</a>
+</p>
 
-<!-- 
+## From itch to shipped
 
-## My Stats
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://volls.co"><img src="https://mishalabdullah.com/images/volls.webp" alt="Screenshot of volls" width="420"></a>
+      <h3><a href="https://volls.co">volls ↗</a></h3>
+      <p><strong>Did you actually mean to open that tab?</strong></p>
+      <p>Pick the sites that distract you. volls gives you five seconds to change your mind before they open.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://openreview.si"><img src="https://mishalabdullah.com/images/openreview-home.png" alt="Screenshot of Openreview.si" width="420"></a>
+      <h3><a href="https://openreview.si">Openreview.si ↗</a></h3>
+      <p><strong>A second pair of eyes on your pull request.</strong></p>
+      <p>An open-source AI code review agent I built to give developers feedback before they merge.</p>
+    </td>
+  </tr>
+</table>
 
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=Mishalabdullah&theme=dark&background=000000)]([https://git.io/streak-stats](https://github-readme-streak-stats.herokuapp.com/?user=Mishalabdullah))
+**Also shipped:** [Kryate](https://kryate.com), an AI résumé builder · [Beckn Onix GUI](https://github.com/beckn/beckn-onix), a graphical installer that made it upstream.
 
-[![Mishal' github stats](https://github-readme-stats.vercel.app/api?username=Mishalabdullah)](https://github.com/Mishalabdullah/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mishalabdullah&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)](https://github.com/kushal98?tab=repositories)
+## 💻 What I reach for
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mishalabdullah&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-17191E?style=for-the-badge&logo=astro&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
--->
-# [My Blog](https://medium.com/@Prinux)
-[![My Website](/myscreenshot2.png)](https://medium.com/@Prinux)
+## 🎬 This sounded like a good idea at the time
+
+[![Watch: Installing Omarchy on a MacBook M1 Pro](https://i.ytimg.com/vi/M-6kydLGrgw/mqdefault.jpg)](https://www.youtube.com/watch?v=M-6kydLGrgw)
+
+**I put Linux on my M1 MacBook.** [Watch the Omarchy install](https://www.youtube.com/watch?v=M-6kydLGrgw) or [see what broke after leaving macOS](https://www.youtube.com/watch?v=yJYKrfAkYvk).
+
+---
+
+**Building something weird and useful? Show me.** [LinkedIn](https://www.linkedin.com/in/mishalat/) · [X](https://x.com/mishalabdula)
